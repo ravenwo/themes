@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "themes": [
+    {
+      "id": "amethyst",
+      "name": "Amethyst",
+      "description": "A deep purple theme that matches Raven's own colors",
+      "author": "Raven",
+      "version": "1.0.0",
+      "mode": "dark",
+      "file": "amethyst.theme.css",
+      "url": "https://raw.githubusercontent.com/ravenwo/themes/main/themes/amethyst.theme.css",
+      "sha256": "7e9140b469b6c03b0554da883c8dafbe52a55570961d53936f8c93ceff9901d4",
+      "colors": {
+        "bg": "#0a0714",
+        "side": "#140e24",
+        "card": "#1d1433",
+        "accent": "#a020fc",
+        "text": "#ede9fe",
+        "muted": "#a79fc4"
+      }
+    },
+    {
+      "id": "daybreak",
+      "name": "Daybreak",
+      "description": "A bright lavender light theme",
+      "author": "Raven",
+      "version": "1.0.0",
+      "mode": "light",
+      "file": "daybreak.theme.css",
+      "url": "https://raw.githubusercontent.com/ravenwo/themes/main/themes/daybreak.theme.css",
+      "sha256": "c41a256872a3b0f3893ccd1b14802995bd6b80200f806df752b266d1a7fc2bbc",
+      "colors": {
+        "bg": "#ebe5f7",
+        "side": "#f5f2fb",
+        "card": "#ffffff",
+        "accent": "#7a12d9",
+        "text": "#1f1633",
+        "muted": "#62587a"
+      }
+    },
+    {
+      "id": "liquid-glass",
+      "name": "Liquid Glass",
+      "description": "Translucent, rounded glass surfaces that follow Apple's Liquid Glass look in dark and light mode",
+      "author": "Raven",
+      "version": "1.0.0",
+      "mode": "adaptive",
+      "file": "liquid-glass.theme.css",
+      "url": "https://raw.githubusercontent.com/ravenwo/themes/main/themes/liquid-glass.theme.css",
+      "sha256": "2ed779f957f664f128396c35ac8b5c7074a07463489da4b809d3a1ff1fac9cf3",
+      "colors": {
+        "bg": "#040a15",
+        "side": "#0c1a30",
+        "card": "#16294a",
+        "accent": "#0a84ff",
+        "text": "#f2f7ff",
+        "muted": "#9db2d2"
+      }
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "description": "A calm dark blue theme for late-night chats",
+      "author": "Raven",
+      "version": "1.0.0",
+      "mode": "dark",
+      "file": "midnight.theme.css",
+      "url": "https://raw.githubusercontent.com/ravenwo/themes/main/themes/midnight.theme.css",
+      "sha256": "6fef4f529309e35e517542861a5c15f5a035744fb0c4ea1e69adf1dcdfaa9e16",
+      "colors": {
+        "bg": "#0e1014",
+        "side": "#121419",
+        "card": "#1d2027",
+        "accent": "#4c8dff",
+        "text": "#e6e9ef",
+        "muted": "#9aa3b2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+name: Theme request
+description: Suggest a new theme for Raven
+labels: [enhancement]
+body:
+  - type: input
+    id: theme
+    attributes:
+      label: Theme idea
+    validations:
+      required: true
+  - type: textarea
+    id: look
+    attributes:
+      label: What should it look like?
+      description: Colors, light or dark, and where it is meant to be used.
+    validations:
+      required: true

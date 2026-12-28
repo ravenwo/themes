@@ -1,0 +1,30 @@
+name: Theme bug
+description: Report a bug in a Raven theme
+labels: [bug]
+body:
+  - type: input
+    id: theme
+    attributes:
+      label: Theme file
+      description: The file name, such as midnight.theme.css.
+    validations:
+      required: true
+  - type: input
+    id: raven-version
+    attributes:
+      label: Raven version
+    validations:
+      required: true
+  - type: input
+    id: phoenix-build
+    attributes:
+      label: Discord Phoenix version/build and platform
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What looks wrong?
+      description: Say what part of Discord looks wrong and what you expected instead. Add a screenshot if you can.
+    validations:
+      required: true
