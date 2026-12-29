@@ -1,0 +1,26 @@
+/**
+ * @name AMOLED
+ * @description True black surfaces for OLED screens, with light text and a soft blue accent
+ * @author Raven
+ * @version 1.0.0
+ * @platform desktop, mobile
+ * @source https://github.com/ravenwo/themes
+ * @mode dark
+ **/
+
+:root {
+  --bg-primary: #000000;
+  --bg-secondary: #050505;
+  --bg-tertiary: #000000;
+  --bg-elevated: #0d0d0d;
+  --accent: #5b9dff;
+  --text-normal: #f5f5f5;
+  --text-muted: #b8b8b8;
+  --border-subtle: #242424;
+}
+
+#sidebar-nav, #user-panels {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+}

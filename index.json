@@ -25,6 +25,52 @@
       }
     },
     {
+      "id": "amoled",
+      "name": "AMOLED",
+      "description": "True black surfaces for OLED screens, with light text and a soft blue accent",
+      "author": "Raven",
+      "version": "1.0.0",
+      "mode": "dark",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "file": "amoled.theme.css",
+      "url": "https://raw.githubusercontent.com/ravenwo/themes/main/themes/amoled.theme.css",
+      "sha256": "954ef1f1dfb5df279af54ff04235be487902303f892a32dff3ebdf685dde7ab2",
+      "colors": {
+        "bg": "#000000",
+        "side": "#050505",
+        "card": "#0d0d0d",
+        "accent": "#5b9dff",
+        "text": "#f5f5f5",
+        "muted": "#b8b8b8"
+      }
+    },
+    {
+      "id": "colorblind-friendly",
+      "name": "Colorblind Friendly",
+      "description": "A dark blue and orange palette with strong text contrast for color vision needs",
+      "author": "Raven",
+      "version": "1.0.0",
+      "mode": "dark",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "file": "colorblind-friendly.theme.css",
+      "url": "https://raw.githubusercontent.com/ravenwo/themes/main/themes/colorblind-friendly.theme.css",
+      "sha256": "1c7e375677c9b7cebf958778cb93ae9c9820163ef5419fcc057589cf412f615d",
+      "colors": {
+        "bg": "#050f18",
+        "side": "#0b1c2c",
+        "card": "#10263a",
+        "accent": "#ff9f1c",
+        "text": "#f4f8fb",
+        "muted": "#c3d3e0"
+      }
+    },
+    {
       "id": "daybreak",
       "name": "Daybreak",
       "description": "A bright lavender light theme",
@@ -45,6 +91,29 @@
         "accent": "#7a12d9",
         "text": "#1f1633",
         "muted": "#62587a"
+      }
+    },
+    {
+      "id": "high-contrast",
+      "name": "High Contrast",
+      "description": "Black surfaces, white text and bright yellow accents for clearer reading",
+      "author": "Raven",
+      "version": "1.0.0",
+      "mode": "dark",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "file": "high-contrast.theme.css",
+      "url": "https://raw.githubusercontent.com/ravenwo/themes/main/themes/high-contrast.theme.css",
+      "sha256": "159e18e1dcd5d2865ac1d2301795bda2284d47bf19c1a1f0f7c353a576baf5df",
+      "colors": {
+        "bg": "#000000",
+        "side": "#080808",
+        "card": "#111111",
+        "accent": "#ffd60a",
+        "text": "#ffffff",
+        "muted": "#e6e6e6"
       }
     },
     {

@@ -1,0 +1,26 @@
+/**
+ * @name High Contrast
+ * @description Black surfaces, white text and bright yellow accents for clearer reading
+ * @author Raven
+ * @version 1.0.0
+ * @platform desktop, mobile
+ * @source https://github.com/ravenwo/themes
+ * @mode dark
+ **/
+
+:root {
+  --bg-primary: #000000;
+  --bg-secondary: #080808;
+  --bg-tertiary: #000000;
+  --bg-elevated: #111111;
+  --accent: #ffd60a;
+  --text-normal: #ffffff;
+  --text-muted: #e6e6e6;
+  --border-subtle: #ffffff;
+}
+
+#sidebar-nav, #user-panels {
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-subtle);
+  border-radius: 12px;
+}

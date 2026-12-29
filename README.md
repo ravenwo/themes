@@ -12,6 +12,9 @@ A Raven theme is one `.theme.css` file in `themes/`. It sets Discord's color tok
 | Midnight | `midnight.theme.css` | dark | desktop, mobile |
 | Daybreak | `daybreak.theme.css` | light | desktop, mobile |
 | Liquid Glass | `liquid-glass.theme.css` | adaptive | desktop, mobile |
+| AMOLED | `amoled.theme.css` | dark | desktop, mobile |
+| High Contrast | `high-contrast.theme.css` | dark | desktop, mobile |
+| Colorblind Friendly | `colorblind-friendly.theme.css` | dark | desktop, mobile |
 
 Liquid Glass is also the built-in theme that ships with Raven. It follows Discord's dark and light appearance, so its `@mode` is `adaptive`.
 

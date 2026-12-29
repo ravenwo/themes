@@ -1,0 +1,26 @@
+/**
+ * @name Colorblind Friendly
+ * @description A dark blue and orange palette with strong text contrast for color vision needs
+ * @author Raven
+ * @version 1.0.0
+ * @platform desktop, mobile
+ * @source https://github.com/ravenwo/themes
+ * @mode dark
+ **/
+
+:root {
+  --bg-primary: #07131f;
+  --bg-secondary: #0b1c2c;
+  --bg-tertiary: #050f18;
+  --bg-elevated: #10263a;
+  --accent: #ff9f1c;
+  --text-normal: #f4f8fb;
+  --text-muted: #c3d3e0;
+  --border-subtle: #2b4d6b;
+}
+
+#sidebar-nav, #user-panels {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+}
