@@ -6,18 +6,18 @@ A Raven theme is one `.theme.css` file in `themes/`. It sets Discord's color tok
 
 ## Themes
 
-| Theme | File | Mode |
-| :--- | :--- | :--- |
-| Amethyst | `amethyst.theme.css` | dark |
-| Midnight | `midnight.theme.css` | dark |
-| Daybreak | `daybreak.theme.css` | light |
-| Liquid Glass | `liquid-glass.theme.css` | adaptive |
+| Theme | File | Mode | Platforms |
+| :--- | :--- | :--- | :--- |
+| Amethyst | `amethyst.theme.css` | dark | desktop, mobile |
+| Midnight | `midnight.theme.css` | dark | desktop, mobile |
+| Daybreak | `daybreak.theme.css` | light | desktop, mobile |
+| Liquid Glass | `liquid-glass.theme.css` | adaptive | desktop, mobile |
 
 Liquid Glass is also the built-in theme that ships with Raven. It follows Discord's dark and light appearance, so its `@mode` is `adaptive`.
 
 ## Install a theme
 
-- **In Raven:** open **User Settings → Raven Settings → Themes**. The **Theme Catalog** lists every theme here; select **Install**.
+- **In Raven:** open **User Settings → Raven Settings → Themes**. The **Theme Catalog** lists every theme here; select **Install**. Raven on Android and iOS has the same **Theme Catalog** under **Raven → Themes** and lists only the themes tagged for mobile.
 - **From the website:** the [Raven website](https://github.com/ravenwo/website) shows the themes and has a **Copy URL** button for each one.
 - **By hand:** in the **Themes** tab, select **+ URL** and paste:
 
@@ -37,7 +37,7 @@ index.json              Theme catalog, generated from the files in themes/
 tools/generate_index.py Regenerates and checks index.json
 ```
 
-`index.json` holds a `schema` and a `themes` list. Each theme has its `id`, `name`, `description`, `author`, `version`, `mode`, `file`, `url`, `sha256`, and preview `colors`. Raven and the website read this file.
+`index.json` holds a `schema` and a `themes` list. Each theme has its `id`, `name`, `description`, `author`, `version`, `mode`, `platforms` (when the theme sets `@platform`), `file`, `url`, `sha256`, and preview `colors`. Raven and the website read this file.
 
 ## Add or fix a theme
 
@@ -52,10 +52,13 @@ tools/generate_index.py Regenerates and checks index.json
     * @author Your Name
     * @version 1.0.0
     * @mode dark
+    * @platform desktop, mobile
     **/
    ```
 
    `@name`, `@description`, `@author`, and `@version` are required. The lines can also start with ` * `. `@mode` is optional: use `dark`, `light`, or `adaptive` (follows Discord's dark and light appearance). Leave it out for an adaptive theme.
+
+   `@platform` is optional: a comma-separated list of the platforms where the theme works. Use `desktop` for desktop Raven, `mobile` for Raven on Android and iOS, or an OS name (`windows`, `linux`, `macos`, `android`, `ios`). Leave it out to list the theme on every platform. Mobile Raven's Theme Catalog only shows themes whose `@platform` includes `mobile` (or its OS), so a theme that sets no color tokens mobile Raven can paint must say `@platform desktop`.
 
 4. Set Raven's color variables in `:root`, or use any custom property names Raven reads. For the preview on the website and in the catalog, the generator picks these when they are present:
 

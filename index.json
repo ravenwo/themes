@@ -8,9 +8,13 @@
       "author": "Raven",
       "version": "1.0.0",
       "mode": "dark",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
       "file": "amethyst.theme.css",
       "url": "https://raw.githubusercontent.com/ravenwo/themes/main/themes/amethyst.theme.css",
-      "sha256": "7e9140b469b6c03b0554da883c8dafbe52a55570961d53936f8c93ceff9901d4",
+      "sha256": "606ee407313071a46ac43fe9d2a390ae42a78587aa6c8793d2dbad2790dc8bea",
       "colors": {
         "bg": "#0a0714",
         "side": "#140e24",
@@ -27,9 +31,13 @@
       "author": "Raven",
       "version": "1.0.0",
       "mode": "light",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
       "file": "daybreak.theme.css",
       "url": "https://raw.githubusercontent.com/ravenwo/themes/main/themes/daybreak.theme.css",
-      "sha256": "c41a256872a3b0f3893ccd1b14802995bd6b80200f806df752b266d1a7fc2bbc",
+      "sha256": "313669108b4e94f2e13f770efe41458e23b60937f7067a0f2f14c41636327dd3",
       "colors": {
         "bg": "#ebe5f7",
         "side": "#f5f2fb",
@@ -46,9 +54,13 @@
       "author": "Raven",
       "version": "1.0.0",
       "mode": "adaptive",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
       "file": "liquid-glass.theme.css",
       "url": "https://raw.githubusercontent.com/ravenwo/themes/main/themes/liquid-glass.theme.css",
-      "sha256": "2ed779f957f664f128396c35ac8b5c7074a07463489da4b809d3a1ff1fac9cf3",
+      "sha256": "448bf9bc80ee36bfea23f6db74dc52a252d75651f1a8bd07ed6692ed42208994",
       "colors": {
         "bg": "#040a15",
         "side": "#0c1a30",
@@ -65,9 +77,13 @@
       "author": "Raven",
       "version": "1.0.0",
       "mode": "dark",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
       "file": "midnight.theme.css",
       "url": "https://raw.githubusercontent.com/ravenwo/themes/main/themes/midnight.theme.css",
-      "sha256": "6fef4f529309e35e517542861a5c15f5a035744fb0c4ea1e69adf1dcdfaa9e16",
+      "sha256": "6522c34b6b50dd9e5e9ecfb211bcc05bda82439526cc11365a6e116a31aa493b",
       "colors": {
         "bg": "#0e1014",
         "side": "#121419",

@@ -7,6 +7,7 @@ Thank you for making themes for Raven! New themes and fixes to existing themes a
 - Keep one theme per pull request.
 - The theme is one `.theme.css` file in `themes/`, named with lowercase letters and digits, with single dashes between words.
 - It has the `@name`, `@description`, `@author`, and `@version` header tags. `@mode` is optional: `dark`, `light`, or `adaptive` (the default; follows Discord's dark and light appearance).
+- `@platform` is optional: a comma-separated list such as `desktop, mobile`. Add `mobile` only when the theme's color tokens paint on Raven's Android and iOS app; leave the tag out to list the theme everywhere, or use `@platform desktop` for a desktop-only theme.
 - It sets colors Raven reads in `:root`, such as `--bg-tertiary`, `--bg-secondary`, `--bg-elevated`, `--accent`, `--text-normal`, and `--text-muted`.
 - It does not use `@import`.
 - Run `python tools/generate_index.py` and commit `index.json`.

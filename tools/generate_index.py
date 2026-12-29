@@ -23,6 +23,7 @@ TAG = re.compile(r"^\s*\*?\s*@([A-Za-z]+)\s+(.*?)\s*$")
 BLOCK = re.compile(r"([^{}]+)\{([^{}]*)\}", re.S)
 VAR = re.compile(r"--([A-Za-z0-9-]+)\s*:\s*([^;]+);")
 IMPORTANT = re.compile(r"\s*!important\s*$", re.I)
+PLATFORM = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 COLOR = re.compile(
     r"^(?:#[0-9a-fA-F]{3,8}|(?:rgb|rgba|hsl|hsla|oklch)\([0-9a-zA-Z.,%\s/]+\)|[a-zA-Z]+)$"
 )
@@ -78,6 +79,19 @@ COLORS = (
     ("text", ("text-normal", "text-primary", "text-1", "text-2")),
     ("muted", ("text-muted", "text-secondary", "text-3", "text-4")),
 )
+
+
+def platforms_of(value):
+    """The `@platform` list: `desktop`, `mobile`, an OS, or a comma list."""
+    if value is None:
+        return []
+    targets = [part.strip().lower() for part in value.split(",")]
+    if not targets or any(not target for target in targets):
+        raise ValueError("@platform lists no target")
+    for target in targets:
+        if not PLATFORM.match(target):
+            raise ValueError(f"@platform target {target!r} is not a platform name")
+    return targets
 
 
 def metadata(source):
@@ -152,18 +166,29 @@ def entry(path):
         raise ValueError(
             f"{file}: sets no colors Raven can apply; add color variables in :root"
         )
-    return {
+    try:
+        platforms = platforms_of(tags.get("platform"))
+    except ValueError as err:
+        raise ValueError(f"{file}: {err}") from err
+    item = {
         "id": match.group(1),
         "name": tags["name"],
         "description": tags["description"],
         "author": tags["author"],
         "version": tags["version"],
         "mode": mode,
-        "file": file,
-        "url": f"{RAW_BASE}{file}",
-        "sha256": hashlib.sha256(data).hexdigest(),
-        "colors": preview,
     }
+    if platforms:
+        item["platforms"] = platforms
+    item.update(
+        {
+            "file": file,
+            "url": f"{RAW_BASE}{file}",
+            "sha256": hashlib.sha256(data).hexdigest(),
+            "colors": preview,
+        }
+    )
+    return item
 
 
 def catalog():
